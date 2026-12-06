@@ -16,7 +16,7 @@
   <a href="CHANGELOG.md">更新记录</a>
 </p>
 
-![ChronoDesk v1.1.6 工时记录界面，使用示例数据展示周工时和日均](docs/images/work-history.png)
+![ChronoDesk 工时记录窗口，展示一周的每日工时和汇总](docs/images/work-history.png)
 
 ## 功能
 

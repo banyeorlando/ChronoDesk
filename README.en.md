@@ -16,7 +16,7 @@
   <a href="CHANGELOG.md">Changelog (中文)</a>
 </p>
 
-![ChronoDesk v1.1.6 work history showing weekly totals and daily averages with sample data](docs/images/work-history.png)
+![ChronoDesk work history showing daily hours and the weekly summary](docs/images/work-history.png)
 
 ## Features
 
