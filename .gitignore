@@ -1,0 +1,13 @@
+node_modules/
+.build/
+dist/
+release/
+release-native/
+*.log
+.DS_Store
+.idea/
+.swiftpm/
+/output/
+/legacy/
+/.superpowers/
+/docs/superpowers/
