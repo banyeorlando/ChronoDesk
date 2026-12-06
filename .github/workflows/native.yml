@@ -1,0 +1,22 @@
+name: Native macOS
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-package:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unit and regression tests
+        run: swift test
+      - name: Build and verify universal app and disk image
+        run: ./scripts/build-native-app.sh --dmg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ChronoDesk-macOS
+          path: release-native/*.dmg
